@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – My Dictionary</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px 10px;
+    }
+    header h1 {
+        text-align: center;
+      margin: 0;
+      font-size: 28px;
+    }
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+    h2 {
+      color: #4a90e2;
+      margin-top: 0;
+    }
+    p {
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #666;
+    }
+    #btn{
+        height:50px;
+        width:150px;
+        font-size: 20px;
+        border-radius: 5px;
+        border: none;
+        color:#4a90e2;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<header>
+    <a href="dictionary.html"><button id="btn">Back</button></a>
+  <h1>About This Dictionary</h1>
+</header>
+
+<main>
+  <h2>Developer</h2>
+  <p><strong>Rahul</strong> – A passionate developer focused on building simple and useful tools for learning.</p>
+  
+  <h2>About the Dictionary</h2>
+  <p>This dictionary is designed to help you quickly find word meanings, translations, and pronunciations. 
+     It’s easy to use, clean in design, and perfect for students, professionals, or anyone curious about words.</p>
+</main>
+
+<footer>
+  © <span id="year"></span> Rahul Kumar Sui. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

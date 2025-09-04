@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dictionary.css">
+</head>
+<body>
+    <div class="dictionary">
+        <header>
+            <div class="heads head1">
+                <a href=""><h2><div style="position: relative; top: -6px;"><img height="50px" width="40px" style="position: relative; top: 6px;" src="https://img.icons8.com/?size=100&id=puIW4ev5LerM&format=png&color=000000" alt="">Dictionary</div></h2></a>
+            </div>
+            <div class="heads head2">
+                <a href="#"><div>Home</div></a>
+                <a href="about.html"><div>About</div></a>
+            </div>
+            <div class="heads head3" id="head3">
+                |||
+            </div>
+        </header>
+        <div class=" heads head4" >
+        <a href=""><div>Home</div></a>
+        <a href="about.html"><div>About</div></a>
+        <a href=""><div>Setting</div></a>
+        </div>
+        <div class="dictionaryC">
+            <div class="container">
+                <div class="search">
+                    <input type="text" width="200px" name="text" title="text" placeholder="Search word here" id="inputword">
+                    <button type="button"class="btnss" onclick="search()"><img src="https://img.icons8.com/?size=100&id=7695&format=png&color=000000" height="30px" width="30px" alt="">Search</button>
+                    <button type="button" class="btnss" id="Speak">🎙️</button>
+                    <button type="button" class="btnss" onclick="speacktext(inputword.value)" id="inputmic">🔊</button>
+                </div>
+            </div>
+            <section id="section1" class="sections">
+                <div class="box1s">
+                    <h3><b>Hindi Translation</b></h3>
+                    <button type="button" class="btnss" id='btnhindi'">🔊</button>
+                </div>
+                <div id="box2s1">-----</div>
+            </section>
+            <section id="section2" class="sections">
+                <div class="box1s">
+                    <h3><b>English Translation</b></h3>
+                    <button type="button"class="btnss" onclick="speacktext(inputword.value)">🔊</button>
+                </div>
+                <div id="box2s2">-----</div>
+            </section>
+            </div>
+    </div>
+</body>
+<script src="dictionary.js"></script>
+</html>
